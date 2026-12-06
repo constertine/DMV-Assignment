@@ -1,6 +1,6 @@
 # Data Analytics & Visualization (DMV) Assignment
 
-This repository contains my two mandatory DMV assignment as Jupyter notebooks, with the datasets, console outputs and high-resolution charts.
+This repository contains my two DMV assignments as Jupyter notebooks, with the datasets, console outputs and high-resolution charts.
 
 ## Assignments and notebooks
 

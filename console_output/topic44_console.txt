@@ -1,0 +1,444 @@
+
+====================================================================================================
+STEP 0 - ANALYTICS LIFECYCLE: PROBLEM FORMULATION
+====================================================================================================
+Problem   : Pedestrians and cyclists (Vulnerable Road Users, VRU) die disproportionately on Indian roads.
+            Which crash, road, time and emergency-response factors raise the chance that a crash is FATAL,
+            and where should police enforcement, infrastructure and ambulance resources be focused?
+Universe  : All police-recorded road crashes in 12 districts of Haryana, 01-Jan-2022 to 31-Dec-2024.
+Sample    : 2,400 crash records (synthetic, seeded with roll no. 12413006) + emergency-services (EMS) JSON feed.
+Hypotheses:
+  H1  Impact speed is higher in fatal crashes than in non-fatal crashes (One-Way ANOVA over severity).
+  H2  VRU crashes at night on unlit roads have a higher fatality rate than other crashes (stratified analysis, chi-square).
+  H3  Ambulance response time differs by road type; rural roads are slower (One-Way ANOVA).
+  H4  Presence of a footpath / cycle lane lowers the fatality rate of pedestrians / cyclists.
+
+====================================================================================================
+STEP 1 - SYNTHETIC DATA GENERATION (police CSV + EMS semi-structured JSON)
+====================================================================================================
+Saved data/road_crashes_police.csv (2418 rows) and data/emergency_response.json (2208 records)
+
+====================================================================================================
+STEP 2 - DATA EXPLORATION: STRUCTURED (CSV) AND SEMI-STRUCTURED (JSON)
+====================================================================================================
+Head of police CSV:
+   crash_id        date  hour   district         road_type        victim_type   age  gender  vehicle_speed street_lighting footpath_available cycle_lane weather alcohol_detected  hospital_distance_km  ambulance_response_min         severity
+0         1  2023-12-31     2     Rohtak  National Highway      Heavy vehicle  26.0  Female           78.9              No                 No         No     Fog               No                   1.1                     8.1  Grievous Injury
+1         2  2024-02-13    15   Gurugram  National Highway  Car/Light vehicle  58.0    Male           70.1              No                 No         No   Clear               No                  25.3                     NaN  Grievous Injury
+2         3  2023-01-16    12  Faridabad        Urban Road         Pedestrian  36.0    Male           29.4             Yes                Yes        Yes     Fog               No                   4.9                    10.6  Grievous Injury
+3         4  2024-05-04     0    Sonipat        Rural Road            Cyclist  32.0    Male           22.2              No                 No         No   Clear               No                  33.7                    40.8     Minor Injury
+4         5  2022-12-17    16   Gurugram        Urban Road         Pedestrian  30.0    Male           30.2             Yes                Yes         No    Rain               No                   8.6                    19.2            Fatal
+
+One raw JSON record (nested structure):
+{
+  "crash_ref": "CR-00839",
+  "district": "Gurgaon",
+  "ems": {
+    "response_min": 13.2,
+    "ambulance_type": "108-BLS"
+  },
+  "hospital": {
+    "level": "Medical College",
+    "trauma_centre": true
+  },
+  "golden_hour_met": true
+}
+
+Flattened JSON columns: ['crash_ref', 'district', 'golden_hour_met', 'ems.response_min', 'ems.ambulance_type', 'hospital.level', 'hospital.trauma_centre']
+
+--- Veracity audit: police CSV ------------------------------------------------------------------
+Shape: 2418 rows x 17 columns
+
+Column types:
+crash_id                    int64
+date                          str
+hour                        int64
+district                      str
+road_type                     str
+victim_type                   str
+age                       float64
+gender                        str
+vehicle_speed             float64
+street_lighting               str
+footpath_available            str
+cycle_lane                    str
+weather                       str
+alcohol_detected              str
+hospital_distance_km      float64
+ambulance_response_min    float64
+severity                      str
+
+Missing values (columns with at least one):
+                        missing  missing_%
+age                         155       6.41
+vehicle_speed               179       7.40
+weather                      38       1.57
+ambulance_response_min      106       4.38
+
+Exact duplicate rows: 18
+
+Numeric summary:
+                         count     mean     std  min     25%     50%      75%     max
+crash_id                2418.0  1200.45  692.49  1.0  601.25  1201.5  1798.75  2400.0
+hour                    2418.0    13.61    6.06  0.0    9.00    15.0    19.00    23.0
+age                     2263.0    38.19   16.30 -1.0   27.00    38.0    49.00   215.0
+vehicle_speed           2239.0    50.51   40.69  8.0   34.90    47.5    62.10   999.0
+hospital_distance_km    2418.0    12.69   10.61  0.3    4.90     9.5    17.58    98.9
+ambulance_response_min  2312.0    24.23   40.20  6.6   14.80    20.0    27.60   999.0
+   [chart saved] 01_missing_values.png
+
+--- Veracity rules (domain validity checks) -----------------------------------------------------
+   age outside 1-100               : 6 records
+   vehicle_speed > 160 km/h        : 8 records
+   ambulance_response_min > 240    : 6 records
+
+====================================================================================================
+STEP 3 - DATA PREPROCESSING
+====================================================================================================
+
+--- 3.1 Multi-source integration (schema matching, entity resolution, conflict resolution) ------
+Removed 18 exact duplicate FIR rows -> 2400 unique crashes.
+Schema mapping : JSON crash_ref 'CR-00012' -> crash_id 12 ; ems.response_min -> ems_response_min ; hospital.* flattened
+District spellings in JSON before cleaning: ['Ambala', 'Faridabad', 'GURUGRAM', 'Gurgaon', 'Gurugram', 'Hisar', 'Jhajjar', 'KARNAL', 'Karnal', 'Kurukshetra', 'Panipat', 'Rewari', 'Rohtak', 'SONIPAT', 'Sirsa', 'Sonepat', 'Sonipat']
+District spellings after entity resolution : ['Ambala', 'Faridabad', 'Gurugram', 'Hisar', 'Jhajjar', 'Karnal', 'Kurukshetra', 'Panipat', 'Rewari', 'Rohtak', 'Sirsa', 'Sonipat']
+Join coverage  : 2208 of 2400 crashes matched in the EMS feed (92.0%)
+Conflicts      : district names differing after cleaning = 0 ; response-time disagreements > 5 min = 191
+Resolution rule: police FIR is authoritative for district; EMS system time-stamps are authoritative for response time.
+
+--- 3.2 Impossible values converted to missing (veracity rules) ---------------------------------
+age                       158
+vehicle_speed             184
+ambulance_response_min     11
+
+--- Outlier detection - Z-score vs Tukey IQR fences ---------------------------------------------
+                column    n  |z|>3  outside IQR fences  lower fence  upper fence
+                   age 2242      4                   5        -6.00        82.00
+         vehicle_speed 2216      3                   1        -5.55       102.25
+  hospital_distance_km 2400     43                  85       -14.00        36.40
+ambulance_response_min 2389     35                  73        -5.60        48.00
+   [chart saved] 02_outliers_before_after.png
+
+--- 3.3 Missing-value imputation (Mean / Median / k-NN / Regression benchmark) ------------------
+
+--- Imputation benchmark for 'vehicle_speed' (RMSE on 332 hidden known values; lower = better) --
+Regression    12.347
+k-NN (k=5)    13.048
+Mean          17.476
+Median        17.609
+=> Best method for 'vehicle_speed': Regression
+
+--- Imputation benchmark for 'ambulance_response_min' (RMSE on 358 hidden known values; lower = better) -
+Regression     5.509
+k-NN (k=5)     6.150
+Mean           9.874
+Median        10.039
+=> Best method for 'ambulance_response_min': Regression
+
+--- Imputation benchmark for 'age' (RMSE on 336 hidden known values; lower = better) ------------
+Regression    15.659
+Median        16.058
+Mean          16.059
+k-NN (k=5)    16.548
+=> Best method for 'age': Regression
+
+Remaining missing in core columns after imputation: 0
+
+--- Smoothing by equal-depth bin means - ambulance_response_min (20 bins) -----------------------
+First bin raw values   : [2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+First bin smoothed     : [6.1, 6.1, 6.1, 6.1, 6.1, 6.1]
+Std dev before / after : 10.10 / 10.06   (mean preserved: 22.06 vs 22.06)
+   [chart saved] 03_bin_smoothing.png
+
+--- Redundancy test 1: Pearson correlation (numeric attributes) ---------------------------------
+                                         pair      r p-value  redundant (|r|>0.8)
+hospital_distance_km ~ ambulance_response_min  0.836 0.0e+00                 True
+                        vehicle_speed ~ fatal  0.297 6.4e-50                False
+         vehicle_speed ~ hospital_distance_km  0.182 2.6e-19                False
+                 hospital_distance_km ~ fatal  0.163 1.1e-15                False
+       vehicle_speed ~ ambulance_response_min  0.144 1.1e-12                False
+               ambulance_response_min ~ fatal  0.140 4.8e-12                False
+                                  age ~ fatal  0.062 2.5e-03                False
+                         vehicle_speed ~ hour  0.038 6.3e-02                False
+                                   age ~ hour -0.035 9.1e-02                False
+                hour ~ ambulance_response_min  0.030 1.4e-01                False
+
+--- Redundancy test 2: Chi-square test of independence (categorical attributes) -----------------
+                                pair  chi2  dof  p-value  Cramer's V
+      road_type ~ footpath_available 913.0    3 1.3e-197       0.617
+         road_type ~ street_lighting 619.5    3 5.8e-134       0.508
+street_lighting ~ footpath_available 217.9    1  2.6e-49       0.301
+                road_type ~ severity 130.5    6  1.0e-25       0.165
+             road_type ~ victim_type 131.8   12  2.6e-22       0.135
+       footpath_available ~ severity  34.4    2  3.3e-08       0.120
+    victim_type ~ footpath_available  28.8    4  8.7e-06       0.109
+          street_lighting ~ severity  26.3    2  1.9e-06       0.105
+       victim_type ~ street_lighting  18.6    4  9.3e-04       0.088
+              victim_type ~ severity  37.2    8  1.1e-05       0.088
+
+Note: 'severity' and 'fatal' are the same information (Cramer's V = 1.0) -> 'severity' must never be used to predict 'fatal'.
+Note: hospital_distance_km ~ ambulance_response_min is strongly correlated -> response time is mostly a function of distance.
+
+--- Leakage demonstration: adding 'severity' (derived from the outcome) -------------------------
+   hold-out AUC without leaky column  : 0.698
+   hold-out AUC WITH leaky column     : 1.000
+   => the suspiciously inflated score is the warning sign; the leaky column is dropped from the final model.
+
+--- Leakage-free scikit-learn pipelines  (target = 'fatal', train=1800, test=600) ---------------
+              model   5-fold CV AUC  hold-out AUC
+Logistic Regression 0.755 +/- 0.015         0.698
+      Random Forest 0.732 +/- 0.009         0.700
+
+Best model: Random Forest. Classification report on untouched hold-out set:
+              precision    recall  f1-score   support
+
+           0      0.818     0.954     0.881       477
+           1      0.500     0.179     0.263       123
+
+    accuracy                          0.795       600
+   macro avg      0.659     0.566     0.572       600
+weighted avg      0.753     0.795     0.754       600
+
+
+--- Top-10 Random-Forest feature importances ----------------------------------------------------
+vehicle_speed                    0.253
+hospital_distance_km             0.131
+age                              0.124
+ambulance_response_min           0.123
+hour                             0.100
+victim_type_Pedestrian           0.039
+road_type_National Highway       0.026
+road_type_Urban Road             0.025
+victim_type_Two-wheeler          0.018
+victim_type_Car/Light vehicle    0.016
+   [chart saved] 04_feature_importance.png
+
+====================================================================================================
+STEP 4 - DATA REDUCTION AND TRANSFORMATION
+====================================================================================================
+
+--- PCA dimensionality reduction (7 attributes) -------------------------------------------------
+ PC  variance_%  cumulative_%
+PC1       27.30         27.30
+PC2       17.52         44.83
+PC3       16.60         61.43
+PC4       13.29         74.72
+PC5       11.57         86.29
+PC6       11.38         97.67
+PC7        2.33        100.00
+=> 6 of 7 components retain >= 90% of variance  (reduction 14%)
+
+Loadings of first two components:
+                          PC1    PC2
+age                    -0.031 -0.425
+vehicle_speed           0.260  0.227
+hour                    0.051  0.569
+hospital_distance_km    0.679 -0.112
+ambulance_response_min  0.673 -0.105
+night                   0.015  0.576
+vru                    -0.124 -0.298
+   [chart saved] 05_pca.png
+
+--- Haar wavelet transform (5 levels) - daily crashes -------------------------------------------
+Original length: 1088   coefficients kept: 163  (15%)   compression ratio: 6.7:1
+Reconstruction RMSE: 0.935   variance explained by reconstruction: 58.9%
+   [chart saved] 06_haar_wavelet.png
+
+--- Parametric numerosity reduction: ambulance_response_min = a + b*hospital_distance_km --------
+n = 2400 points  ->  3 stored parameters: slope b = 0.9124, intercept a = 10.8478, residual sd = 5.546
+R^2 = 0.698, p-value = 0.0e+00, storage reduction = 1600x
+   [chart saved] 07_regression_reduction.png
+
+--- Numerosity reduction by k-Means (k = 5) -----------------------------------------------------
+ k  inertia  silhouette
+ 2   6441.1       0.317
+ 3   5008.7       0.281
+ 4   4211.4       0.255
+ 5   3778.1       0.235
+ 6   3398.6       0.223
+ 7   3117.3       0.234
+ 8   2896.4       0.233
+
+2400 records represented by 5 centroids (480x reduction). Cluster profiles:
+         size    age  vehicle_speed  hospital_distance_km  ambulance_response_min  fatal
+cluster                                                                                 
+0         447  23.63          36.57                  6.85                   17.50  0.078
+1         555  46.90          33.06                  5.65                   14.98  0.086
+2         442  52.05          59.35                 11.29                   20.71  0.299
+3         452  28.34          68.23                 10.89                   19.93  0.308
+4         504  37.55          49.49                 26.56                   37.01  0.278
+   [chart saved] 08_kmeans.png
+
+--- Stratified sampling (20% of records) on severity --------------------------------------------
+                 population_%  stratified_%  simple_random_%  |strat-pop|  |srs-pop|
+severity                                                                            
+Minor Injury            44.92         44.91            44.58         0.01       0.34
+Grievous Injury         34.50         34.51            32.92         0.01       1.58
+Fatal                   20.58         20.58            22.50         0.00       1.92
+Sample size: 481 of 2400.  Max deviation - stratified: 0.01 pp,  simple random: 1.92 pp
+
+--- Outlier-robust normalisation - ambulance_response_min (with extremes) -----------------------
+            scaling   min   max  mean   std    IQR  skew
+                raw  2.00 96.80 22.35 11.07 13.400  1.34
+      min-max [0,1]  0.00  1.00  0.21  0.12  0.141  1.34
+            z-score -1.84  6.73  0.00  1.00  1.211  1.34
+robust (median/IQR) -1.34  5.73  0.18  0.83  1.000  1.34
+=> Min-max squeezes the bulk of the data into a narrow band when extremes exist (small IQR); robust scaling keeps the bulk spread out.
+   [chart saved] 09_normalisation.png
+
+--- Supervised (entropy/decision-tree) discretisation of impact speed (km/h) --------------------
+Cut points: [39.1, 53.4, 57.5]
+                  n  fatality rate %
+vehicle_speed                       
+(-inf, 39.15]   787              7.9
+(39.15, 53.35]  652             15.0
+(53.35, 57.55]  216             23.1
+(57.55, inf]    745             38.1
+   [chart saved] 10_supervised_discretisation.png
+
+====================================================================================================
+STEP 4b - OLAP DATA CUBE OPERATIONS (measures: crashes, fatalities, fatality rate)
+====================================================================================================
+
+--- Base cube: district x year x victim_type (first 8 cells) ------------------------------------
+                                 crashes  fatalities  fatality_rate_pct
+district year victim_type                                              
+Ambala   2022 Car/Light vehicle       19           2               10.5
+              Cyclist                  9           4               44.4
+              Heavy vehicle            8           0                0.0
+              Pedestrian              11           3               27.3
+              Two-wheeler             18           2               11.1
+         2023 Car/Light vehicle       20           3               15.0
+              Cyclist                  3           0                0.0
+              Heavy vehicle            5           2               40.0
+
+--- ROLL-UP  district -> zone  and  month -> year (climb the hierarchy) -------------------------
+         crashes  fatalities  fatality_rate_pct
+zone                                           
+Central      318          70               22.0
+North       1059         207               19.5
+South        707         156               22.1
+West         316          61               19.3
+
+      crashes  fatalities  fatality_rate_pct
+year                                        
+2022      779         160               20.5
+2023      802         161               20.1
+2024      819         173               21.1
+
+--- DRILL-DOWN  zone 'North' -> districts ;  year 2024 -> quarters ------------------------------
+             crashes  fatalities  fatality_rate_pct
+district                                           
+Ambala           187          38               20.3
+Karnal           232          31               13.4
+Kurukshetra      147          30               20.4
+Panipat          219          50               22.8
+Sonipat          274          58               21.2
+
+         crashes  fatalities  fatality_rate_pct
+quarter                                        
+1            224          48               21.4
+2            191          29               15.2
+3            191          47               24.6
+4            213          49               23.0
+
+--- SLICE  victim_type = 'Pedestrian'  (fix one dimension) --------------------------------------
+                  crashes  fatalities  fatality_rate_pct
+road_type                                               
+National Highway      149          71               47.7
+Rural Road             76          21               27.6
+State Highway          90          36               40.0
+Urban Road            251          28               11.2
+
+--- DICE  victim in {Pedestrian, Cyclist} AND road in {National Highway, Urban Road} AND year in {2023, 2024} -
+                                   crashes  fatalities  fatality_rate_pct
+road_type        victim_type year                                        
+National Highway Cyclist     2023       11           4               36.4
+                             2024        9           5               55.6
+                 Pedestrian  2023       46          20               43.5
+                             2024       52          25               48.1
+Urban Road       Cyclist     2023       22           3               13.6
+                             2024       20           2               10.0
+                 Pedestrian  2023       78          10               12.8
+                             2024       91          10               11.0
+
+--- PIVOT  zone (rows) x victim_type (columns) -> fatality rate % -------------------------------
+victim_type  Car/Light vehicle  Cyclist  Heavy vehicle  Pedestrian  Two-wheeler
+zone                                                                           
+Central                   18.1     34.8           33.3        27.1         16.7
+North                     17.4     27.2           17.2        28.8         14.2
+South                     18.6     25.8           16.7        28.9         20.2
+West                      17.1     31.8           20.8        22.0         16.1
+
+====================================================================================================
+STEP 5 - VISUALISATION AND HYPOTHESIS TESTING
+====================================================================================================
+   [chart saved] 11_distributions_speed.png
+   [chart saved] 12_correlation_heatmap.png
+
+--- H1: impact speed vs severity (One-Way ANOVA) ------------------------------------------------
+
+--- One-Way ANOVA: vehicle_speed across severity ------------------------------------------------
+H0: all group means are equal.   H1: at least one group mean differs.
+          group    n  mean   std
+          Fatal  494 58.63 16.59
+Grievous Injury  828 46.20 16.76
+   Minor Injury 1078 45.91 16.01
+F(2, 2397) = 115.64, p = 1.13e-48,  eta-squared = 0.088   Levene p = 0.088
+Decision at alpha = 0.05: REJECT H0 - group means differ significantly.
+Tukey HSD significant pairs: Fatal vs Grievous Injury (p=0); Fatal vs Minor Injury (p=0)
+   [chart saved] 13_anova_speed_severity.png
+
+--- H3: ambulance response time vs road type (One-Way ANOVA) ------------------------------------
+
+--- One-Way ANOVA: ambulance_response_min across road_type --------------------------------------
+H0: all group means are equal.   H1: at least one group mean differs.
+           group   n  mean   std
+National Highway 726 22.04  8.66
+      Rural Road 432 30.33 10.50
+   State Highway 497 24.82 10.11
+      Urban Road 745 15.45  5.89
+F(3, 2396) = 294.23, p = 1.33e-162,  eta-squared = 0.269   Levene p = 0.000
+Decision at alpha = 0.05: REJECT H0 - group means differ significantly.
+Tukey HSD significant pairs: National Highway vs Rural Road (p=0); National Highway vs State Highway (p=2.24e-07); National Highway vs Urban Road (p=0); Rural Road vs State Highway (p=0); Rural Road vs Urban Road (p=0); State Highway vs Urban Road (p=0)
+   [chart saved] 14_anova_response_roadtype.png
+
+--- H2: night x lighting stratification for VRU (chi-square) ------------------------------------
+                 n  fatality_rate_pct
+context                              
+Day / Lit      245               20.4
+Day / Unlit    228               26.3
+Night / Lit    154               22.7
+Night / Unlit  138               48.6
+Night/Unlit vs all other VRU contexts: chi2 = 35.24, p = 2.92e-09  -> significant
+
+--- H4: infrastructure protection (chi-square) --------------------------------------------------
+Pedestrians by footpath_available:
+                      n  fatality_rate_pct
+footpath_available                        
+No                  355               33.8
+Yes                 211               17.1
+   chi2 = 17.75, p = 2.52e-05
+Cyclists by cycle_lane:
+              n  fatality_rate_pct
+cycle_lane                        
+No          180               29.4
+Yes          19               15.8
+   chi2 = 0.98, p = 0.322
+   [chart saved] 15_stratified_fatality.png
+
+====================================================================================================
+STEP 5b - EXECUTIVE DASHBOARD
+====================================================================================================
+   [chart saved] 16_executive_dashboard.png
+
+====================================================================================================
+KEY FINDINGS & RECOMMENDATIONS
+====================================================================================================
+1. 27.7% of VRU crashes are fatal vs 17.2% for other users - VRUs need priority protection.
+2. Fatality probability rises steeply with impact speed (supervised bins, ANOVA): enforce 30 km/h zones near pedestrian crossings and speed cameras on highways.
+3. Night + unlit roads multiply VRU risk: fix street lighting on rural roads / highways first.
+4. Footpaths are associated with a significantly lower pedestrian fatality rate (H4 chi-square); the cycle-lane effect is not statistically significant in this sample (few cyclist crashes on lanes) - prioritise footpaths and collect more cycle-lane data.
+5. Rural roads have the longest ambulance response (ANOVA) - station 108 ambulances/trauma-care closer to highway stretches.
+Model: leakage-free pipelines (Logistic Regression and Random Forest, hold-out AUC about 0.70); speed, distance and response time dominate the Random-Forest importances - see 04_feature_importance.png.
+
+DONE - all charts are in outputs/topic44/

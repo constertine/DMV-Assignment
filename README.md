@@ -18,12 +18,11 @@ README.md
 requirements.txt
 Topic44_Road_Fatalities.ipynb        Assignment 1
 Topic30_Undertrial_Detention.ipynb   Assignment 2
-make_qr.py                           helper to generate the repository QR code
 data/                                generated datasets (CSV and JSON)
 outputs/topic44/                     16 charts for Topic 44 (200 dpi PNG)
 outputs/topic30/                     16 charts for Topic 30 (200 dpi PNG)
 console_output/                      console logs of the submitted run
-report/                              printable report (Word)
+report/                              report (Word)
 ```
 
 ## How to run

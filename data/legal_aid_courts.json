@@ -1,0 +1,8654 @@
+[
+ {
+  "prison_code": "PR-001",
+  "fy": 2021,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1083.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 59.5,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-001",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 722.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 21.7,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-001",
+  "fy": 2023,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 722.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 58.7,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-002",
+  "fy": 2021,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 321.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 30.7,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-002",
+  "fy": 2022,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 321.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 58.3,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-003",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 592.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 37.8,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-003",
+  "fy": 2023,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 592.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 1
+  },
+  "courts": {
+   "video_conf_pct": 64.5,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-004",
+  "fy": 2021,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 986.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 33.7,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-004",
+  "fy": 2022,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 1973.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 29.5,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-004",
+  "fy": 2023,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 1973.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 43.2,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-005",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 148.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 55.9,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-005",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 148.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 63.8,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-005",
+  "fy": 2023,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 148.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 29.5,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-006",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 480.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 22.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-006",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 480.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 44.0,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-006",
+  "fy": 2023,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 480.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 56.5,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-007",
+  "fy": 2021,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 888.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 4.4,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-007",
+  "fy": 2022,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 888.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 46.4,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-007",
+  "fy": 2023,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 888.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 43.4,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-008",
+  "fy": 2021,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 48.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 20.2,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-008",
+  "fy": 2022,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 95.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 42.0,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-008",
+  "fy": 2023,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 95.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 50.0,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-009",
+  "fy": 2021,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 160.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 40.4,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-009",
+  "fy": 2022,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 160.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 48.5,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-009",
+  "fy": 2023,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 160.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 2
+  },
+  "courts": {
+   "video_conf_pct": 51.9,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-010",
+  "fy": 2021,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 88.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 30.2,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-010",
+  "fy": 2022,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 88.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 42.6,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-010",
+  "fy": 2023,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 44.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 62.3,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-011",
+  "fy": 2021,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 694.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 2
+  },
+  "courts": {
+   "video_conf_pct": 14.2,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-011",
+  "fy": 2022,
+  "state_name": "UP",
+  "sanctioned_capacity": 694.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 30.3,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-011",
+  "fy": 2023,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 1041.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 50.1,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-012",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 85.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 21
+  },
+  "courts": {
+   "video_conf_pct": 14.5,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-012",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 85.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 27
+  },
+  "courts": {
+   "video_conf_pct": 52.3,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-012",
+  "fy": 2023,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 68.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 55.5,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-013",
+  "fy": 2021,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 92.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 34.0,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-013",
+  "fy": 2022,
+  "state_name": "MH",
+  "sanctioned_capacity": 92.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 45.2,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-013",
+  "fy": 2023,
+  "state_name": "MH",
+  "sanctioned_capacity": 74.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 40.2,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-014",
+  "fy": 2021,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 90.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 65.6,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-014",
+  "fy": 2022,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 113.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 52.0,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-014",
+  "fy": 2023,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 113.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 41.3,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-015",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 114.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 29.1,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-015",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 114.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 35.9,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-016",
+  "fy": 2021,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 62.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 27.4,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-016",
+  "fy": 2022,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 20.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 36.3,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-016",
+  "fy": 2023,
+  "state_name": "TN",
+  "sanctioned_capacity": 41.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 68.2,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-017",
+  "fy": 2021,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 1718.0,
+  "legal_aid": {
+   "panel_lawyers": 11,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 43.3,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-017",
+  "fy": 2022,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 1718.0,
+  "legal_aid": {
+   "panel_lawyers": 12,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 54.0,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-018",
+  "fy": 2021,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 64.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 25.9,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-018",
+  "fy": 2022,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 64.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 71.3,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-018",
+  "fy": 2023,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 64.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 41.7,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-019",
+  "fy": 2021,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 1609.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 40.4,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-019",
+  "fy": 2022,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 1609.0,
+  "legal_aid": {
+   "panel_lawyers": 8,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 44.9,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-019",
+  "fy": 2023,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 1609.0,
+  "legal_aid": {
+   "panel_lawyers": 8,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 61.0,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-020",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1151.0,
+  "legal_aid": {
+   "panel_lawyers": 9,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 40.5,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-020",
+  "fy": 2023,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1151.0,
+  "legal_aid": {
+   "panel_lawyers": 11,
+   "paralegal_volunteers": 16
+  },
+  "courts": {
+   "video_conf_pct": 60.5,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-021",
+  "fy": 2021,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 87.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 18
+  },
+  "courts": {
+   "video_conf_pct": 51.4,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-021",
+  "fy": 2022,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 109.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 31.9,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-021",
+  "fy": 2023,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 109.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 19
+  },
+  "courts": {
+   "video_conf_pct": 47.9,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-022",
+  "fy": 2021,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 104.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 40.0,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-022",
+  "fy": 2022,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 156.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 43.3,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-022",
+  "fy": 2023,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 104.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 20
+  },
+  "courts": {
+   "video_conf_pct": 56.5,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-023",
+  "fy": 2021,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 521.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 52.0,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-023",
+  "fy": 2023,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 521.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 2
+  },
+  "courts": {
+   "video_conf_pct": 36.7,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-024",
+  "fy": 2021,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 1346.0,
+  "legal_aid": {
+   "panel_lawyers": 10,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 33.1,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-024",
+  "fy": 2022,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 1346.0,
+  "legal_aid": {
+   "panel_lawyers": 10,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 56.9,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-024",
+  "fy": 2023,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 1346.0,
+  "legal_aid": {
+   "panel_lawyers": 9,
+   "paralegal_volunteers": 18
+  },
+  "courts": {
+   "video_conf_pct": 43.6,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-025",
+  "fy": 2021,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 1012.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 49.2,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-025",
+  "fy": 2022,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 1012.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 29.4,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-025",
+  "fy": 2023,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 1012.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 66.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-026",
+  "fy": 2021,
+  "state_name": "MH",
+  "sanctioned_capacity": 695.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 32.4,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-026",
+  "fy": 2022,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 695.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 41.4,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-026",
+  "fy": 2023,
+  "state_name": "MH",
+  "sanctioned_capacity": 695.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 78.5,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-027",
+  "fy": 2023,
+  "state_name": "TN",
+  "sanctioned_capacity": 146.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 41.5,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-028",
+  "fy": 2021,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 220.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 27.0,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-028",
+  "fy": 2022,
+  "state_name": "UP",
+  "sanctioned_capacity": 220.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 68.8,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-028",
+  "fy": 2023,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 220.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 74.6,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-029",
+  "fy": 2021,
+  "state_name": "UP",
+  "sanctioned_capacity": 702.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 62.2,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-029",
+  "fy": 2022,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 702.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 54.2,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-029",
+  "fy": 2023,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 702.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 59.6,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-030",
+  "fy": 2021,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 531.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 38.7,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-030",
+  "fy": 2022,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 531.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 22.6,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-030",
+  "fy": 2023,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 266.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 37.8,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-031",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 96.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 37.6,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-031",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 96.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 43.9,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-032",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 250.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 40.0,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-032",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 250.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 47.9,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-032",
+  "fy": 2023,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 250.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 46.4,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-033",
+  "fy": 2021,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 139.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 41.9,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-033",
+  "fy": 2022,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 139.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 42.1,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-033",
+  "fy": 2023,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 139.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 53.8,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-034",
+  "fy": 2021,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 607.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 24.7,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-034",
+  "fy": 2022,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 607.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 30.4,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-034",
+  "fy": 2023,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 304.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 52.6,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-035",
+  "fy": 2021,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 126.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 28.0,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-035",
+  "fy": 2022,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 158.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 59.1,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-035",
+  "fy": 2023,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 126.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 71.7,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-036",
+  "fy": 2021,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 692.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 58.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-036",
+  "fy": 2022,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 692.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 46.6,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-036",
+  "fy": 2023,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 692.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 48.1,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-037",
+  "fy": 2021,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 745.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 1
+  },
+  "courts": {
+   "video_conf_pct": 41.2,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-037",
+  "fy": 2022,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 596.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 49.2,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-037",
+  "fy": 2023,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 745.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 52.9,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-038",
+  "fy": 2021,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 1016.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 33.4,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-038",
+  "fy": 2022,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 1016.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 2
+  },
+  "courts": {
+   "video_conf_pct": 41.6,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-038",
+  "fy": 2023,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 1016.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 28.6,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-039",
+  "fy": 2021,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 279.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 32.8,
+   "utrc_meetings": 0
+  }
+ },
+ {
+  "prison_code": "PR-039",
+  "fy": 2022,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 279.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 82.1,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-039",
+  "fy": 2023,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 279.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 46.8,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-040",
+  "fy": 2022,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 97.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 36.0,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-040",
+  "fy": 2023,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 97.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 45.7,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-041",
+  "fy": 2021,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 53.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 49.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-041",
+  "fy": 2022,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 53.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 48.8,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-041",
+  "fy": 2023,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 53.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 52.1,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-042",
+  "fy": 2021,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 184.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 32.9,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-042",
+  "fy": 2022,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 184.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 31.6,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-042",
+  "fy": 2023,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 184.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 47.1,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-043",
+  "fy": 2022,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 673.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 18
+  },
+  "courts": {
+   "video_conf_pct": 46.1,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-043",
+  "fy": 2023,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 673.0,
+  "legal_aid": {
+   "panel_lawyers": 9,
+   "paralegal_volunteers": 16
+  },
+  "courts": {
+   "video_conf_pct": 72.0,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-044",
+  "fy": 2021,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 898.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 78.4,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-044",
+  "fy": 2022,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 898.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 43.6,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-044",
+  "fy": 2023,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 898.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 77.2,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-045",
+  "fy": 2021,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 888.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 24.6,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-045",
+  "fy": 2022,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 888.0,
+  "legal_aid": {
+   "panel_lawyers": 8,
+   "paralegal_volunteers": 17
+  },
+  "courts": {
+   "video_conf_pct": 46.3,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-045",
+  "fy": 2023,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 888.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 62.7,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-046",
+  "fy": 2021,
+  "state_name": "TN",
+  "sanctioned_capacity": 94.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 19
+  },
+  "courts": {
+   "video_conf_pct": 34.3,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-046",
+  "fy": 2022,
+  "state_name": "TN",
+  "sanctioned_capacity": 94.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 31.7,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-046",
+  "fy": 2023,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 94.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 55.9,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-047",
+  "fy": 2021,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 82.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 33.2,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-047",
+  "fy": 2022,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 102.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 79.3,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-047",
+  "fy": 2023,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 82.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 56.3,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-048",
+  "fy": 2021,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 80.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 57.3,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-048",
+  "fy": 2022,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 80.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 17
+  },
+  "courts": {
+   "video_conf_pct": 27.4,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-048",
+  "fy": 2023,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 80.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 60.6,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-049",
+  "fy": 2021,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 1115.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 39.7,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-049",
+  "fy": 2022,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 1115.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 36.8,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-049",
+  "fy": 2023,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 1115.0,
+  "legal_aid": {
+   "panel_lawyers": 8,
+   "paralegal_volunteers": 16
+  },
+  "courts": {
+   "video_conf_pct": 48.8,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-050",
+  "fy": 2021,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 766.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 29.7,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-050",
+  "fy": 2022,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 766.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 49.4,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-051",
+  "fy": 2021,
+  "state_name": "TN",
+  "sanctioned_capacity": 167.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 39.0,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-051",
+  "fy": 2022,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 84.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 19
+  },
+  "courts": {
+   "video_conf_pct": 47.7,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-051",
+  "fy": 2023,
+  "state_name": "TN",
+  "sanctioned_capacity": 167.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 64.6,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-052",
+  "fy": 2021,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 106.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 38.9,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-052",
+  "fy": 2022,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 106.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 64.4,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-052",
+  "fy": 2023,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 106.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 50.1,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-053",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 2087.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 55.2,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-053",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 2087.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 27.2,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-053",
+  "fy": 2023,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 2087.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 53.0,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-054",
+  "fy": 2021,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 111.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 18.5,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-054",
+  "fy": 2022,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 56.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 45.0,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-054",
+  "fy": 2023,
+  "state_name": "TN",
+  "sanctioned_capacity": 111.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 73.5,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-055",
+  "fy": 2022,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 1010.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 44.7,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-055",
+  "fy": 2023,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 1010.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 52.9,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-056",
+  "fy": 2021,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 344.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 18
+  },
+  "courts": {
+   "video_conf_pct": 43.2,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-056",
+  "fy": 2022,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 344.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 19.5,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-056",
+  "fy": 2023,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 344.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 17
+  },
+  "courts": {
+   "video_conf_pct": 70.6,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-057",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 1253.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 40.2,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-057",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 626.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 47.1,
+   "utrc_meetings": 10
+  }
+ },
+ {
+  "prison_code": "PR-057",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 1253.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 18
+  },
+  "courts": {
+   "video_conf_pct": 75.0,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-058",
+  "fy": 2021,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 79.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 26.7,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-058",
+  "fy": 2023,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 79.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 59.2,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-059",
+  "fy": 2022,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 653.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 41.4,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-059",
+  "fy": 2023,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 522.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 31.0,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-060",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 584.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 57.1,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-060",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 584.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 46.7,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-060",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 584.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 49.4,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-061",
+  "fy": 2021,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 735.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 26.9,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-061",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 919.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 32.5,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-061",
+  "fy": 2023,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 919.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 54.9,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-062",
+  "fy": 2021,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 83.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 29.8,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-062",
+  "fy": 2023,
+  "state_name": "TN",
+  "sanctioned_capacity": 83.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 40.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-063",
+  "fy": 2023,
+  "state_name": "MH",
+  "sanctioned_capacity": 120.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 38.1,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-064",
+  "fy": 2021,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 106.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 25.5,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-064",
+  "fy": 2022,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 106.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 41.5,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-064",
+  "fy": 2023,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 106.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 50.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-065",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 87.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 28.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-065",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 87.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 55.4,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-066",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 91.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 41.5,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-066",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 91.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 36.1,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-066",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 91.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 51.3,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-067",
+  "fy": 2021,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 3336.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 36.8,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-067",
+  "fy": 2022,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 3336.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 42.1,
+   "utrc_meetings": 0
+  }
+ },
+ {
+  "prison_code": "PR-067",
+  "fy": 2023,
+  "state_name": "TN",
+  "sanctioned_capacity": 3336.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 78.4,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-068",
+  "fy": 2021,
+  "state_name": "MH",
+  "sanctioned_capacity": 148.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 32.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-068",
+  "fy": 2022,
+  "state_name": "MH",
+  "sanctioned_capacity": 148.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 59.2,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-068",
+  "fy": 2023,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 148.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 70.9,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-069",
+  "fy": 2021,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 84.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 39.1,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-069",
+  "fy": 2022,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 84.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 41.2,
+   "utrc_meetings": 11
+  }
+ },
+ {
+  "prison_code": "PR-069",
+  "fy": 2023,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 84.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 47.3,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-070",
+  "fy": 2021,
+  "state_name": "TN",
+  "sanctioned_capacity": 1456.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 20.8,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-070",
+  "fy": 2022,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 1456.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 17.0,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-070",
+  "fy": 2023,
+  "state_name": "TN",
+  "sanctioned_capacity": 1456.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 58.6,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-071",
+  "fy": 2021,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 110.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 28.1,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-071",
+  "fy": 2022,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 110.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 52.5,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-071",
+  "fy": 2023,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 110.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 52.3,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-072",
+  "fy": 2021,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 59.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 50.0,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-072",
+  "fy": 2022,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 59.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 43.9,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-072",
+  "fy": 2023,
+  "state_name": "MH",
+  "sanctioned_capacity": 59.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 17
+  },
+  "courts": {
+   "video_conf_pct": 81.4,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-073",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 170.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 52.2,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-073",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 170.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 31.9,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-073",
+  "fy": 2023,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 170.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 38.1,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-074",
+  "fy": 2021,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 114.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 16
+  },
+  "courts": {
+   "video_conf_pct": 53.3,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-074",
+  "fy": 2022,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 114.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 21
+  },
+  "courts": {
+   "video_conf_pct": 46.7,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-074",
+  "fy": 2023,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 114.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 18
+  },
+  "courts": {
+   "video_conf_pct": 42.4,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-075",
+  "fy": 2022,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 969.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 33.6,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-075",
+  "fy": 2023,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 969.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 38.9,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-076",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 880.0,
+  "legal_aid": {
+   "panel_lawyers": 9,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 27.2,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-076",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 880.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 38.7,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-076",
+  "fy": 2023,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 880.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 22
+  },
+  "courts": {
+   "video_conf_pct": 37.3,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-077",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 874.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 22.9,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-077",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 874.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 35.8,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-077",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 874.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 2
+  },
+  "courts": {
+   "video_conf_pct": 52.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-078",
+  "fy": 2021,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 87.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 17
+  },
+  "courts": {
+   "video_conf_pct": 34.6,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-079",
+  "fy": 2021,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 927.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 10.9,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-079",
+  "fy": 2022,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 927.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 28.2,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-079",
+  "fy": 2023,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 927.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 47.8,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-080",
+  "fy": 2021,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 160.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 3.5,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-080",
+  "fy": 2022,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 200.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 46.2,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-080",
+  "fy": 2023,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 200.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 20
+  },
+  "courts": {
+   "video_conf_pct": 58.5,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-081",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 77.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 47.3,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-081",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 96.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 38.2,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-081",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 96.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 46.4,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-082",
+  "fy": 2021,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 120.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 2.2,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-082",
+  "fy": 2022,
+  "state_name": "UP",
+  "sanctioned_capacity": 120.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 28.5,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-082",
+  "fy": 2023,
+  "state_name": "UP",
+  "sanctioned_capacity": 120.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 52.1,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-083",
+  "fy": 2021,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 182.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 42.9,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-083",
+  "fy": 2023,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 182.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 24
+  },
+  "courts": {
+   "video_conf_pct": 85.2,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-084",
+  "fy": 2022,
+  "state_name": "UP",
+  "sanctioned_capacity": 110.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 16
+  },
+  "courts": {
+   "video_conf_pct": 22.0,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-084",
+  "fy": 2023,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 110.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 48.9,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-085",
+  "fy": 2021,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 130.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 20.7,
+   "utrc_meetings": 0
+  }
+ },
+ {
+  "prison_code": "PR-085",
+  "fy": 2022,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 130.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 20
+  },
+  "courts": {
+   "video_conf_pct": 64.9,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-085",
+  "fy": 2023,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 130.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 49.2,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-086",
+  "fy": 2021,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 182.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 18
+  },
+  "courts": {
+   "video_conf_pct": 48.4,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-086",
+  "fy": 2022,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 182.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 20
+  },
+  "courts": {
+   "video_conf_pct": 24.5,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-086",
+  "fy": 2023,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 182.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 18
+  },
+  "courts": {
+   "video_conf_pct": 36.8,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-087",
+  "fy": 2021,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 80.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 24.9,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-087",
+  "fy": 2022,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 80.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 18
+  },
+  "courts": {
+   "video_conf_pct": 46.6,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-087",
+  "fy": 2023,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 80.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 16
+  },
+  "courts": {
+   "video_conf_pct": 45.7,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-088",
+  "fy": 2021,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 284.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 43.4,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-088",
+  "fy": 2023,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 355.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 55.3,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-089",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 136.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 29.1,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-089",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 136.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 37.8,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-089",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 136.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 66.1,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-090",
+  "fy": 2021,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 2622.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 17.8,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-090",
+  "fy": 2022,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 2622.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 30.2,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-090",
+  "fy": 2023,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 2622.0,
+  "legal_aid": {
+   "panel_lawyers": 9,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 44.2,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-091",
+  "fy": 2021,
+  "state_name": "TN",
+  "sanctioned_capacity": 948.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 38.0,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-091",
+  "fy": 2022,
+  "state_name": "TN",
+  "sanctioned_capacity": 948.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 37.0,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-091",
+  "fy": 2023,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 948.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 37.6,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-092",
+  "fy": 2021,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 211.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 55.2,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-092",
+  "fy": 2022,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 211.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 30.5,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-092",
+  "fy": 2023,
+  "state_name": "UP",
+  "sanctioned_capacity": 211.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 53.0,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-093",
+  "fy": 2021,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 113.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 16
+  },
+  "courts": {
+   "video_conf_pct": 14.5,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-093",
+  "fy": 2022,
+  "state_name": "MH",
+  "sanctioned_capacity": 113.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 50.1,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-094",
+  "fy": 2021,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 131.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 0
+  },
+  "courts": {
+   "video_conf_pct": 21.4,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-094",
+  "fy": 2022,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 131.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 62.7,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-094",
+  "fy": 2023,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 196.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 1
+  },
+  "courts": {
+   "video_conf_pct": 48.6,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-095",
+  "fy": 2021,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 209.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 15.9,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-095",
+  "fy": 2022,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 209.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 58.8,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-095",
+  "fy": 2023,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 209.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 39.8,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-096",
+  "fy": 2021,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 1322.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 19.5,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-096",
+  "fy": 2022,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 1322.0,
+  "legal_aid": {
+   "panel_lawyers": 10,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 61.0,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-096",
+  "fy": 2023,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 1322.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 45.4,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-097",
+  "fy": 2021,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 857.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 44.5,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-097",
+  "fy": 2022,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 857.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 35.7,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-097",
+  "fy": 2023,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 857.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 41.0,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-098",
+  "fy": 2021,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 152.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 49.6,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-098",
+  "fy": 2022,
+  "state_name": "UP",
+  "sanctioned_capacity": 305.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 49.4,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-098",
+  "fy": 2023,
+  "state_name": "UP",
+  "sanctioned_capacity": 305.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 57.3,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-099",
+  "fy": 2021,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 1198.0,
+  "legal_aid": {
+   "panel_lawyers": 10,
+   "paralegal_volunteers": 19
+  },
+  "courts": {
+   "video_conf_pct": 37.4,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-099",
+  "fy": 2022,
+  "state_name": "TN",
+  "sanctioned_capacity": 1198.0,
+  "legal_aid": {
+   "panel_lawyers": 8,
+   "paralegal_volunteers": 18
+  },
+  "courts": {
+   "video_conf_pct": 26.0,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-099",
+  "fy": 2023,
+  "state_name": "TN",
+  "sanctioned_capacity": 1198.0,
+  "legal_aid": {
+   "panel_lawyers": 10,
+   "paralegal_volunteers": 20
+  },
+  "courts": {
+   "video_conf_pct": 36.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-100",
+  "fy": 2021,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 743.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 31.3,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-100",
+  "fy": 2022,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 743.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 41.6,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-100",
+  "fy": 2023,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 743.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 44.4,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-101",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 144.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 28.9,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-101",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 144.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 56.5,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-101",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 144.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 44.0,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-102",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 578.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 36.8,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-102",
+  "fy": 2023,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 578.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 18
+  },
+  "courts": {
+   "video_conf_pct": 30.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-103",
+  "fy": 2021,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 549.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 38.8,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-103",
+  "fy": 2022,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 549.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 34.1,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-103",
+  "fy": 2023,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 549.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 62.7,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-104",
+  "fy": 2021,
+  "state_name": "UP",
+  "sanctioned_capacity": 220.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 32.5,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-104",
+  "fy": 2022,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 220.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 42.2,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-104",
+  "fy": 2023,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 220.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 36.3,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-105",
+  "fy": 2021,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 247.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 62.3,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-105",
+  "fy": 2022,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 247.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 45.9,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-106",
+  "fy": 2021,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 135.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 1
+  },
+  "courts": {
+   "video_conf_pct": 11.3,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-106",
+  "fy": 2022,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 135.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 35.5,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-106",
+  "fy": 2023,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 135.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 45.2,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-107",
+  "fy": 2021,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 83.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 50.1,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-107",
+  "fy": 2022,
+  "state_name": "TN",
+  "sanctioned_capacity": 83.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 70.3,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-107",
+  "fy": 2023,
+  "state_name": "TN",
+  "sanctioned_capacity": 83.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 55.0,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-108",
+  "fy": 2021,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1019.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 49.1,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-108",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 510.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 27.1,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-108",
+  "fy": 2023,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1019.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 60.6,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-109",
+  "fy": 2021,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 74.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 27.7,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-109",
+  "fy": 2022,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 74.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 47.8,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-109",
+  "fy": 2023,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 74.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 79.5,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-110",
+  "fy": 2022,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 1619.0,
+  "legal_aid": {
+   "panel_lawyers": 13,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 15.6,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-110",
+  "fy": 2023,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 1619.0,
+  "legal_aid": {
+   "panel_lawyers": 11,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 73.7,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-111",
+  "fy": 2021,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 562.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 28.5,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-111",
+  "fy": 2022,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 562.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 66.6,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-111",
+  "fy": 2023,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 562.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 73.9,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-112",
+  "fy": 2021,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 102.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 20
+  },
+  "courts": {
+   "video_conf_pct": 38.9,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-112",
+  "fy": 2022,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 68.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 25
+  },
+  "courts": {
+   "video_conf_pct": 33.2,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-112",
+  "fy": 2023,
+  "state_name": "UP",
+  "sanctioned_capacity": 68.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 24
+  },
+  "courts": {
+   "video_conf_pct": 57.9,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-113",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 455.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 39.5,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-113",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 910.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 55.7,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-113",
+  "fy": 2023,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 910.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 52.2,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-114",
+  "fy": 2021,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 61.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 10.2,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-114",
+  "fy": 2022,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 61.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 59.4,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-114",
+  "fy": 2023,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 61.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 44.6,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-115",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 124.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 36.7,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-115",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 124.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 59.5,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-115",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 124.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 51.5,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-116",
+  "fy": 2021,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 133.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 35.5,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-116",
+  "fy": 2022,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 133.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 34.7,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-116",
+  "fy": 2023,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 133.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 19
+  },
+  "courts": {
+   "video_conf_pct": 43.2,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-117",
+  "fy": 2021,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 514.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 23
+  },
+  "courts": {
+   "video_conf_pct": 48.4,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-117",
+  "fy": 2022,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 514.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 19
+  },
+  "courts": {
+   "video_conf_pct": 38.9,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-117",
+  "fy": 2023,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 514.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 22
+  },
+  "courts": {
+   "video_conf_pct": 35.1,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-118",
+  "fy": 2021,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 955.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 21.2,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-118",
+  "fy": 2022,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 955.0,
+  "legal_aid": {
+   "panel_lawyers": 10,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 51.3,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-118",
+  "fy": 2023,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 955.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 60.2,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-119",
+  "fy": 2021,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 108.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 41.6,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-119",
+  "fy": 2022,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 108.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 27.6,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-119",
+  "fy": 2023,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 108.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 38.6,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-120",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 76.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 30.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-120",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 76.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 31.1,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-120",
+  "fy": 2023,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 76.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 38.0,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-121",
+  "fy": 2021,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 823.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 25.4,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-121",
+  "fy": 2022,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 823.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 47.9,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-121",
+  "fy": 2023,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 823.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 61.7,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-122",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 124.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 40.9,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-122",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 124.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 60.8,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-122",
+  "fy": 2023,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 124.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 55.3,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-123",
+  "fy": 2021,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 873.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 24.2,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-123",
+  "fy": 2022,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 873.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 59.0,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-123",
+  "fy": 2023,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 873.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 43.1,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-124",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 3364.0,
+  "legal_aid": {
+   "panel_lawyers": 13,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 32.6,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-124",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 3364.0,
+  "legal_aid": {
+   "panel_lawyers": 12,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 56.4,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-124",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 3364.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 26.5,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-125",
+  "fy": 2021,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 162.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 20.7,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-125",
+  "fy": 2022,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 162.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 40.5,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-125",
+  "fy": 2023,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 81.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 56.8,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-126",
+  "fy": 2021,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1484.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 2
+  },
+  "courts": {
+   "video_conf_pct": 18.0,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-126",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1484.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 49.3,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-126",
+  "fy": 2023,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1484.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 43.1,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-127",
+  "fy": 2021,
+  "state_name": "TN",
+  "sanctioned_capacity": 164.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 14.1,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-127",
+  "fy": 2022,
+  "state_name": "TN",
+  "sanctioned_capacity": 164.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 50.4,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-127",
+  "fy": 2023,
+  "state_name": "TN",
+  "sanctioned_capacity": 205.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 44.7,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-128",
+  "fy": 2021,
+  "state_name": "TN",
+  "sanctioned_capacity": 49.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 23.5,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-128",
+  "fy": 2023,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 49.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 20.1,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-129",
+  "fy": 2021,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 295.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 41.8,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-129",
+  "fy": 2022,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 295.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 37.8,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-129",
+  "fy": 2023,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 295.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 67.0,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-130",
+  "fy": 2021,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 239.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 34.1,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-130",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 239.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 47.0,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-130",
+  "fy": 2023,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 239.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 36.6,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-131",
+  "fy": 2021,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 716.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 36.0,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-131",
+  "fy": 2022,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 716.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 26.8,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-131",
+  "fy": 2023,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 716.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 17.0,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-132",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 2273.0,
+  "legal_aid": {
+   "panel_lawyers": 8,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 35.3,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-132",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 2273.0,
+  "legal_aid": {
+   "panel_lawyers": 9,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 29.2,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-132",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 2273.0,
+  "legal_aid": {
+   "panel_lawyers": 11,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 74.7,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-133",
+  "fy": 2021,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 186.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 53.4,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-133",
+  "fy": 2022,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 186.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 18
+  },
+  "courts": {
+   "video_conf_pct": 51.2,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-133",
+  "fy": 2023,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 186.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 55.5,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-134",
+  "fy": 2021,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 148.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 55.5,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-134",
+  "fy": 2022,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 148.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 42.4,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-134",
+  "fy": 2023,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 148.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 56.6,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-135",
+  "fy": 2021,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 263.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 35.1,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-135",
+  "fy": 2022,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 263.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 26.2,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-135",
+  "fy": 2023,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 263.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 45.5,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-136",
+  "fy": 2021,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 95.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 53.2,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-136",
+  "fy": 2022,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 95.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 44.3,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-136",
+  "fy": 2023,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 95.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 1
+  },
+  "courts": {
+   "video_conf_pct": 65.0,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-137",
+  "fy": 2021,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 53.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 62.3,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-137",
+  "fy": 2022,
+  "state_name": "TN",
+  "sanctioned_capacity": 66.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 26.5,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-137",
+  "fy": 2023,
+  "state_name": "TN",
+  "sanctioned_capacity": 66.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 43.5,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-138",
+  "fy": 2021,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 82.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 39.4,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-138",
+  "fy": 2023,
+  "state_name": "TN",
+  "sanctioned_capacity": 82.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 34.4,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-139",
+  "fy": 2021,
+  "state_name": "MH",
+  "sanctioned_capacity": 577.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 41.4,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-139",
+  "fy": 2022,
+  "state_name": "MH",
+  "sanctioned_capacity": 577.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 38.1,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-139",
+  "fy": 2023,
+  "state_name": "MH",
+  "sanctioned_capacity": 577.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 67.6,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-140",
+  "fy": 2021,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 2454.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 46.3,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-140",
+  "fy": 2022,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 1227.0,
+  "legal_aid": {
+   "panel_lawyers": 10,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 10.0,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-140",
+  "fy": 2023,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 2454.0,
+  "legal_aid": {
+   "panel_lawyers": 10,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 43.3,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-141",
+  "fy": 2021,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 219.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 8.2,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-141",
+  "fy": 2022,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 146.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 44.0,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-141",
+  "fy": 2023,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 146.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 26.9,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-142",
+  "fy": 2021,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 1172.0,
+  "legal_aid": {
+   "panel_lawyers": 11,
+   "paralegal_volunteers": 20
+  },
+  "courts": {
+   "video_conf_pct": 29.9,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-142",
+  "fy": 2022,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 1172.0,
+  "legal_aid": {
+   "panel_lawyers": 14,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 44.7,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-142",
+  "fy": 2023,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 1172.0,
+  "legal_aid": {
+   "panel_lawyers": 13,
+   "paralegal_volunteers": 24
+  },
+  "courts": {
+   "video_conf_pct": 70.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-143",
+  "fy": 2021,
+  "state_name": "UP",
+  "sanctioned_capacity": 1028.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 26.0,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-143",
+  "fy": 2022,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 1028.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 2
+  },
+  "courts": {
+   "video_conf_pct": 81.4,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-143",
+  "fy": 2023,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 1028.0,
+  "legal_aid": {
+   "panel_lawyers": 9,
+   "paralegal_volunteers": 16
+  },
+  "courts": {
+   "video_conf_pct": 47.1,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-144",
+  "fy": 2021,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 896.0,
+  "legal_aid": {
+   "panel_lawyers": 8,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 71.2,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-144",
+  "fy": 2022,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 896.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 17
+  },
+  "courts": {
+   "video_conf_pct": 55.6,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-144",
+  "fy": 2023,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 896.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 62.2,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-145",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 138.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 48.0,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-145",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 138.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 39.9,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-145",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 138.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 41.5,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-146",
+  "fy": 2021,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 888.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 37.1,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-146",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1065.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 47.9,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-146",
+  "fy": 2023,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 710.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 55.0,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-147",
+  "fy": 2021,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 1683.0,
+  "legal_aid": {
+   "panel_lawyers": 10,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 41.4,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-147",
+  "fy": 2022,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 2104.0,
+  "legal_aid": {
+   "panel_lawyers": 9,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 50.8,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-147",
+  "fy": 2023,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 3156.0,
+  "legal_aid": {
+   "panel_lawyers": 8,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 61.1,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-148",
+  "fy": 2021,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 834.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 16.0,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-148",
+  "fy": 2022,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 834.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 70.1,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-148",
+  "fy": 2023,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 834.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 17
+  },
+  "courts": {
+   "video_conf_pct": 37.8,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-149",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 971.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 50.1,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-149",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 971.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 38.2,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-149",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 971.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 51.7,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-150",
+  "fy": 2021,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 416.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 36.3,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-150",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 416.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 8.1,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-150",
+  "fy": 2023,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 416.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 48.2,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-151",
+  "fy": 2021,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 115.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 2.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-151",
+  "fy": 2022,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 115.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 34.3,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-151",
+  "fy": 2023,
+  "state_name": "Odisha",
+  "sanctioned_capacity": 115.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 32.6,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-152",
+  "fy": 2021,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 189.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 55.0,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-152",
+  "fy": 2022,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 189.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 53.2,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-152",
+  "fy": 2023,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 189.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 48.5,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-153",
+  "fy": 2021,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 137.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 16
+  },
+  "courts": {
+   "video_conf_pct": 23.5,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-153",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 137.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 35.5,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-153",
+  "fy": 2023,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 137.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 63.6,
+   "utrc_meetings": 10
+  }
+ },
+ {
+  "prison_code": "PR-154",
+  "fy": 2021,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 645.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 40.3,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-154",
+  "fy": 2022,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 645.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 36.6,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-154",
+  "fy": 2023,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 645.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 60.2,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-155",
+  "fy": 2021,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 465.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 65.1,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-155",
+  "fy": 2022,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 372.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 36.4,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-155",
+  "fy": 2023,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 465.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 44.1,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-156",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 691.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 20.4,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-156",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 691.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 17
+  },
+  "courts": {
+   "video_conf_pct": 60.5,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-156",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 691.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 22
+  },
+  "courts": {
+   "video_conf_pct": 60.5,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-157",
+  "fy": 2021,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1174.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 62.9,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-157",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1174.0,
+  "legal_aid": {
+   "panel_lawyers": 9,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 58.7,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-157",
+  "fy": 2023,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1174.0,
+  "legal_aid": {
+   "panel_lawyers": 8,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 83.3,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-158",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 881.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 38.6,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-158",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 1762.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 2
+  },
+  "courts": {
+   "video_conf_pct": 33.7,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-159",
+  "fy": 2021,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 267.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 57.9,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-159",
+  "fy": 2022,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 267.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 56.9,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-159",
+  "fy": 2023,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 267.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 52.8,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-160",
+  "fy": 2021,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 1253.0,
+  "legal_aid": {
+   "panel_lawyers": 8,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 39.3,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-160",
+  "fy": 2022,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 1253.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 16
+  },
+  "courts": {
+   "video_conf_pct": 32.7,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-160",
+  "fy": 2023,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 1253.0,
+  "legal_aid": {
+   "panel_lawyers": 8,
+   "paralegal_volunteers": 19
+  },
+  "courts": {
+   "video_conf_pct": 54.0,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-161",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 1106.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 67.2,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-161",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 1106.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 44.0,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-161",
+  "fy": 2023,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 1106.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 50.9,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-162",
+  "fy": 2021,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 262.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 2.4,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-162",
+  "fy": 2022,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 262.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 34.0,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-162",
+  "fy": 2023,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 210.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 46.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-163",
+  "fy": 2021,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 104.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 47.4,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-163",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 104.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 2
+  },
+  "courts": {
+   "video_conf_pct": 32.4,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-164",
+  "fy": 2021,
+  "state_name": "MH",
+  "sanctioned_capacity": 544.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 54.3,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-164",
+  "fy": 2022,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 544.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 79.5,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-164",
+  "fy": 2023,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 544.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 48.8,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-165",
+  "fy": 2021,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 153.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 39.5,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-165",
+  "fy": 2022,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 153.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 12.9,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-165",
+  "fy": 2023,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 76.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 17.9,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-166",
+  "fy": 2021,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 127.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 13.1,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-166",
+  "fy": 2022,
+  "state_name": "TN",
+  "sanctioned_capacity": 127.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 27.1,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-166",
+  "fy": 2023,
+  "state_name": "TN",
+  "sanctioned_capacity": 127.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 65.1,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-167",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 256.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 19
+  },
+  "courts": {
+   "video_conf_pct": 19.8,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-167",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 256.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 16
+  },
+  "courts": {
+   "video_conf_pct": 22.3,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-167",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 256.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 25
+  },
+  "courts": {
+   "video_conf_pct": 58.9,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-168",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 31.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 64.7,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-168",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 62.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 48.0,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-168",
+  "fy": 2023,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 62.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 38.5,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-169",
+  "fy": 2022,
+  "state_name": "UP",
+  "sanctioned_capacity": 97.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 42.9,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-169",
+  "fy": 2023,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 97.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 51.4,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-170",
+  "fy": 2021,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 1213.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 38.8,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-170",
+  "fy": 2022,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 1213.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 38.9,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-170",
+  "fy": 2023,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 1213.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 47.7,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-171",
+  "fy": 2021,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 3814.0,
+  "legal_aid": {
+   "panel_lawyers": 12,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 50.9,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-171",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 3814.0,
+  "legal_aid": {
+   "panel_lawyers": 14,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 20.9,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-171",
+  "fy": 2023,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 3814.0,
+  "legal_aid": {
+   "panel_lawyers": 18,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 63.8,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-172",
+  "fy": 2021,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 1279.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 22.1,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-172",
+  "fy": 2022,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 1279.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 74.1,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-172",
+  "fy": 2023,
+  "state_name": "MH",
+  "sanctioned_capacity": 1279.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 90.0,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-173",
+  "fy": 2021,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 93.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 8.8,
+   "utrc_meetings": 0
+  }
+ },
+ {
+  "prison_code": "PR-173",
+  "fy": 2022,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 93.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 70.0,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-174",
+  "fy": 2021,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1716.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 34.2,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-174",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1144.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 32.6,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-174",
+  "fy": 2023,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1144.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 40.9,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-175",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 190.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 52.2,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-175",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 190.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 1
+  },
+  "courts": {
+   "video_conf_pct": 59.1,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-175",
+  "fy": 2023,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 190.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 63.7,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-176",
+  "fy": 2021,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 1564.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 63.3,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-176",
+  "fy": 2022,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 1564.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 16
+  },
+  "courts": {
+   "video_conf_pct": 54.8,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-176",
+  "fy": 2023,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 1564.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 58.2,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-177",
+  "fy": 2021,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 231.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 24.6,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-177",
+  "fy": 2022,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 231.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 22.7,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-177",
+  "fy": 2023,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 231.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 53.8,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-178",
+  "fy": 2021,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 106.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 29.9,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-178",
+  "fy": 2022,
+  "state_name": "West Bengal",
+  "sanctioned_capacity": 106.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 26.9,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-178",
+  "fy": 2023,
+  "state_name": "W.B.",
+  "sanctioned_capacity": 106.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 14.1,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-179",
+  "fy": 2021,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 50.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 39.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-179",
+  "fy": 2022,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 50.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 19.0,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-179",
+  "fy": 2023,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 50.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 64.4,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-180",
+  "fy": 2021,
+  "state_name": "UP",
+  "sanctioned_capacity": 3259.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 60.5,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-180",
+  "fy": 2022,
+  "state_name": "UP",
+  "sanctioned_capacity": 3259.0,
+  "legal_aid": {
+   "panel_lawyers": 10,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 55.2,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-180",
+  "fy": 2023,
+  "state_name": "UP",
+  "sanctioned_capacity": 3259.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 65.7,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-181",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 150.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 42.5,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-181",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 150.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 31.4,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-181",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 150.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 51.8,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-182",
+  "fy": 2021,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 392.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 29.8,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-182",
+  "fy": 2022,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 392.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 18
+  },
+  "courts": {
+   "video_conf_pct": 36.2,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-182",
+  "fy": 2023,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 392.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 17
+  },
+  "courts": {
+   "video_conf_pct": 62.9,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-183",
+  "fy": 2021,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 136.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 49.3,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-183",
+  "fy": 2022,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 136.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 47.4,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-183",
+  "fy": 2023,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 136.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 17
+  },
+  "courts": {
+   "video_conf_pct": 48.9,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-184",
+  "fy": 2021,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 117.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 19
+  },
+  "courts": {
+   "video_conf_pct": 66.0,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-184",
+  "fy": 2022,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 117.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 71.6,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-184",
+  "fy": 2023,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 58.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 24
+  },
+  "courts": {
+   "video_conf_pct": 41.3,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-185",
+  "fy": 2021,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 690.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 36.8,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-185",
+  "fy": 2022,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 1379.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 72.1,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-185",
+  "fy": 2023,
+  "state_name": "Punjab",
+  "sanctioned_capacity": 1379.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 50.7,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-186",
+  "fy": 2021,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 881.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 61.0,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-186",
+  "fy": 2022,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 881.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 50.0,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-186",
+  "fy": 2023,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 881.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 39.8,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-187",
+  "fy": 2022,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 918.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 58.0,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-187",
+  "fy": 2023,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 1836.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 47.3,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-188",
+  "fy": 2021,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 230.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 3.9,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-188",
+  "fy": 2022,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 184.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 51.0,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-189",
+  "fy": 2021,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 266.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 69.2,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-189",
+  "fy": 2022,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 266.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 52.5,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-189",
+  "fy": 2023,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 266.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 30.5,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-190",
+  "fy": 2021,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 764.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 22.5,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-190",
+  "fy": 2022,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 764.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 42.6,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-190",
+  "fy": 2023,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 764.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 20.7,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-191",
+  "fy": 2021,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 91.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 33.3,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-191",
+  "fy": 2023,
+  "state_name": "TN",
+  "sanctioned_capacity": 91.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 0
+  },
+  "courts": {
+   "video_conf_pct": 34.6,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-192",
+  "fy": 2021,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 175.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 25
+  },
+  "courts": {
+   "video_conf_pct": 17.4,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-192",
+  "fy": 2022,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 175.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 24
+  },
+  "courts": {
+   "video_conf_pct": 37.0,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-192",
+  "fy": 2023,
+  "state_name": "Rajasthan",
+  "sanctioned_capacity": 219.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 32
+  },
+  "courts": {
+   "video_conf_pct": 58.0,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-193",
+  "fy": 2021,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 781.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 20.6,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-193",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 781.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 31.3,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-193",
+  "fy": 2023,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 625.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 27.9,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-194",
+  "fy": 2021,
+  "state_name": "TN",
+  "sanctioned_capacity": 116.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 25.9,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-194",
+  "fy": 2022,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 93.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 64.5,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-194",
+  "fy": 2023,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 93.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 59.4,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-195",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 635.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 29.6,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-195",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 635.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 66.8,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-195",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 635.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 43.3,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-196",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 812.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 2
+  },
+  "courts": {
+   "video_conf_pct": 64.9,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-196",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 812.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 39.3,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-196",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 812.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 62.4,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-197",
+  "fy": 2021,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 76.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 9
+  },
+  "courts": {
+   "video_conf_pct": 22.5,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-197",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 76.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 62.6,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-197",
+  "fy": 2023,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 76.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 33.7,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-198",
+  "fy": 2021,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 112.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 19
+  },
+  "courts": {
+   "video_conf_pct": 28.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-198",
+  "fy": 2023,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 112.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 17
+  },
+  "courts": {
+   "video_conf_pct": 51.2,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-199",
+  "fy": 2021,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 360.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 14.6,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-199",
+  "fy": 2022,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 360.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 15
+  },
+  "courts": {
+   "video_conf_pct": 31.1,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-199",
+  "fy": 2023,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 360.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 42.2,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-200",
+  "fy": 2021,
+  "state_name": "MH",
+  "sanctioned_capacity": 3651.0,
+  "legal_aid": {
+   "panel_lawyers": 14,
+   "paralegal_volunteers": 19
+  },
+  "courts": {
+   "video_conf_pct": 51.8,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-200",
+  "fy": 2022,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 2434.0,
+  "legal_aid": {
+   "panel_lawyers": 20,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 44.7,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-200",
+  "fy": 2023,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 2434.0,
+  "legal_aid": {
+   "panel_lawyers": 13,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 62.0,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-201",
+  "fy": 2021,
+  "state_name": "UP",
+  "sanctioned_capacity": 104.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 26.8,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-201",
+  "fy": 2022,
+  "state_name": "Uttar Pradesh",
+  "sanctioned_capacity": 104.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 62.8,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-201",
+  "fy": 2023,
+  "state_name": "U.P.",
+  "sanctioned_capacity": 104.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 60.3,
+   "utrc_meetings": 0
+  }
+ },
+ {
+  "prison_code": "PR-202",
+  "fy": 2021,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 582.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 32.9,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-202",
+  "fy": 2022,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 582.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 35.3,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-202",
+  "fy": 2023,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 582.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 46.6,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-203",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 1259.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 42.2,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-203",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 1007.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 45.8,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-203",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 1259.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 57.3,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-204",
+  "fy": 2021,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 89.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 30.8,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-204",
+  "fy": 2022,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 89.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 22.2,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-204",
+  "fy": 2023,
+  "state_name": "Kerala",
+  "sanctioned_capacity": 71.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 72.5,
+   "utrc_meetings": 9
+  }
+ },
+ {
+  "prison_code": "PR-205",
+  "fy": 2021,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 1055.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 40.6,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-205",
+  "fy": 2022,
+  "state_name": "Haryana",
+  "sanctioned_capacity": 1055.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 44.8,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-206",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 1065.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 37.8,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-206",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 1065.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 28.9,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-206",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 1065.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 48.5,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-207",
+  "fy": 2021,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 71.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 54.6,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-207",
+  "fy": 2022,
+  "state_name": "Madhya Pradesh",
+  "sanctioned_capacity": 71.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 2
+  },
+  "courts": {
+   "video_conf_pct": 55.7,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-207",
+  "fy": 2023,
+  "state_name": "M.P.",
+  "sanctioned_capacity": 71.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 57.6,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-208",
+  "fy": 2021,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 572.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 38.9,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-208",
+  "fy": 2022,
+  "state_name": "MH",
+  "sanctioned_capacity": 572.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 46.5,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-208",
+  "fy": 2023,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 572.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 67.1,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-209",
+  "fy": 2021,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 759.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 23
+  },
+  "courts": {
+   "video_conf_pct": 26.4,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-209",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 380.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 16
+  },
+  "courts": {
+   "video_conf_pct": 66.8,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-209",
+  "fy": 2023,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 380.0,
+  "legal_aid": {
+   "panel_lawyers": 12,
+   "paralegal_volunteers": 12
+  },
+  "courts": {
+   "video_conf_pct": 37.1,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-210",
+  "fy": 2021,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 384.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 25.4,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-210",
+  "fy": 2022,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 384.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 40.5,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-210",
+  "fy": 2023,
+  "state_name": "Gujarat",
+  "sanctioned_capacity": 384.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 44.0,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-211",
+  "fy": 2021,
+  "state_name": "Tamil Nadu",
+  "sanctioned_capacity": 2481.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 18.3,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-211",
+  "fy": 2022,
+  "state_name": "TN",
+  "sanctioned_capacity": 1985.0,
+  "legal_aid": {
+   "panel_lawyers": 7,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 54.2,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-211",
+  "fy": 2023,
+  "state_name": "TN",
+  "sanctioned_capacity": 1985.0,
+  "legal_aid": {
+   "panel_lawyers": 6,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 44.2,
+   "utrc_meetings": 11
+  }
+ },
+ {
+  "prison_code": "PR-212",
+  "fy": 2021,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 133.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 41.6,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-212",
+  "fy": 2022,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 133.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 18
+  },
+  "courts": {
+   "video_conf_pct": 54.1,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-212",
+  "fy": 2023,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 133.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 63.4,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-213",
+  "fy": 2021,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 722.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 13
+  },
+  "courts": {
+   "video_conf_pct": 19.1,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-213",
+  "fy": 2022,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 722.0,
+  "legal_aid": {
+   "panel_lawyers": 4,
+   "paralegal_volunteers": 11
+  },
+  "courts": {
+   "video_conf_pct": 31.6,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-213",
+  "fy": 2023,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 722.0,
+  "legal_aid": {
+   "panel_lawyers": 5,
+   "paralegal_volunteers": 20
+  },
+  "courts": {
+   "video_conf_pct": 49.8,
+   "utrc_meetings": 8
+  }
+ },
+ {
+  "prison_code": "PR-214",
+  "fy": 2021,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1399.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 20.6,
+   "utrc_meetings": 1
+  }
+ },
+ {
+  "prison_code": "PR-214",
+  "fy": 2022,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1399.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 45.7,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-214",
+  "fy": 2023,
+  "state_name": "Bihar",
+  "sanctioned_capacity": 1399.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 46.2,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-215",
+  "fy": 2021,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 338.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 7
+  },
+  "courts": {
+   "video_conf_pct": 0.0,
+   "utrc_meetings": 5
+  }
+ },
+ {
+  "prison_code": "PR-215",
+  "fy": 2022,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 338.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 48.9,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-215",
+  "fy": 2023,
+  "state_name": "Karnataka",
+  "sanctioned_capacity": 338.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 47.5,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-216",
+  "fy": 2021,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 121.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 2
+  },
+  "courts": {
+   "video_conf_pct": 48.0,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-216",
+  "fy": 2022,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 121.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 50.4,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-216",
+  "fy": 2023,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 121.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 38.2,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-217",
+  "fy": 2021,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 123.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 8
+  },
+  "courts": {
+   "video_conf_pct": 39.8,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-217",
+  "fy": 2022,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 123.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 10
+  },
+  "courts": {
+   "video_conf_pct": 62.5,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-217",
+  "fy": 2023,
+  "state_name": "Delhi",
+  "sanctioned_capacity": 123.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 54.2,
+   "utrc_meetings": 7
+  }
+ },
+ {
+  "prison_code": "PR-218",
+  "fy": 2021,
+  "state_name": "TN",
+  "sanctioned_capacity": 256.0,
+  "legal_aid": {
+   "panel_lawyers": 1,
+   "paralegal_volunteers": 5
+  },
+  "courts": {
+   "video_conf_pct": 16.2,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-218",
+  "fy": 2022,
+  "state_name": "TN",
+  "sanctioned_capacity": 511.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 64.1,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-219",
+  "fy": 2021,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 830.0,
+  "legal_aid": {
+   "panel_lawyers": 3,
+   "paralegal_volunteers": 3
+  },
+  "courts": {
+   "video_conf_pct": 34.4,
+   "utrc_meetings": 3
+  }
+ },
+ {
+  "prison_code": "PR-219",
+  "fy": 2022,
+  "state_name": "Maharashtra",
+  "sanctioned_capacity": 664.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 6
+  },
+  "courts": {
+   "video_conf_pct": 70.8,
+   "utrc_meetings": 6
+  }
+ },
+ {
+  "prison_code": "PR-219",
+  "fy": 2023,
+  "state_name": "MH",
+  "sanctioned_capacity": 830.0,
+  "legal_aid": {
+   "panel_lawyers": 2,
+   "paralegal_volunteers": 4
+  },
+  "courts": {
+   "video_conf_pct": 59.3,
+   "utrc_meetings": 4
+  }
+ },
+ {
+  "prison_code": "PR-220",
+  "fy": 2021,
+  "state_name": "MH",
+  "sanctioned_capacity": 1354.0,
+  "legal_aid": {
+   "panel_lawyers": 16,
+   "paralegal_volunteers": 14
+  },
+  "courts": {
+   "video_conf_pct": 13.1,
+   "utrc_meetings": 2
+  }
+ },
+ {
+  "prison_code": "PR-220",
+  "fy": 2022,
+  "state_name": "MH",
+  "sanctioned_capacity": 1354.0,
+  "legal_aid": {
+   "panel_lawyers": 17,
+   "paralegal_volunteers": 16
+  },
+  "courts": {
+   "video_conf_pct": 35.2,
+   "utrc_meetings": 4
+  }
+ }
+]
